@@ -72,3 +72,11 @@ Developers By **NrgOwner**
 - Studio Channel: https://t.me/NGI_Studio
 - Telegram Bot: https://t.me/NRGOfficial_BOT
 - GitHub Official: https://github.com/NRG-Owner
+
+## Copyright & Trademarks
+
+Copyright (c) 2026 NGI Studio (NRG). All rights reserved.
+
+iCodeX and NGI Studio names and logos are the property of NGI Studio (NRG).
+
+Apple, iOS, iPhone, iPad, macOS and Swift are trademarks of Apple Inc. GitHub is a trademark of GitHub, Inc. Telegram is a trademark of Telegram Messenger Inc. Android is a trademark of Google LLC. All other trademarks belong to their respective owners. iCodeX is not affiliated with, sponsored, or endorsed by Apple, GitHub, Telegram, or Google. Third-party components remain under their own licenses — see [NOTICE](NOTICE).

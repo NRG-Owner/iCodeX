@@ -1,0 +1,25 @@
+iCodeX
+Copyright (c) 2026 NGI Studio (NRG). All rights reserved.
+
+This product is proprietary software. See the LICENSE file for terms.
+No part of this product may be copied, modified, distributed, or
+rebranded without prior written permission of NGI Studio (NRG).
+
+Third-party components
+----------------------
+Third-party components included in or used by iCodeX remain the
+property of their respective owners and are governed by their own
+licenses, including (where included):
+
+- Dear ImGui — Copyright (c) 2014-2025 Omar Cornut — MIT License.
+  Its license notice is included with the component and must not
+  be removed.
+
+Trademarks
+----------
+Apple, iOS, iPhone, iPad, macOS and Swift are trademarks of Apple Inc.
+GitHub is a trademark of GitHub, Inc. Telegram is a trademark of
+Telegram Messenger Inc. Android is a trademark of Google LLC.
+All other trademarks belong to their respective owners.
+iCodeX is not affiliated with, sponsored, or endorsed by Apple,
+GitHub, Telegram, or Google.

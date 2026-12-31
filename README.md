@@ -15,8 +15,7 @@
   <a href="https://t.me/+bgrawbGwm100ODZl">Telegram Official Channel</a> ·
   <a href="https://t.me/NGI_Studio">Studio Channel</a> ·
   <a href="https://t.me/NRGOfficial_BOT">Telegram Bot</a> ·
-  <a href="https://github.com/NRG-Owner">GitHub Official</a> ·
-  <a href="https://www.tiktok.com/@icodex_official">TikTok Official</a>
+  <a href="https://github.com/NRG-Owner">GitHub Official</a>
 </p>
 
 > **iCodeX Official is planned for release.** Follow the official channels above for updates.
@@ -73,4 +72,3 @@ Developers By **NrgOwner**
 - Studio Channel: https://t.me/NGI_Studio
 - Telegram Bot: https://t.me/NRGOfficial_BOT
 - GitHub Official: https://github.com/NRG-Owner
-- TikTok Official: https://www.tiktok.com/@icodex_official

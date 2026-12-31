@@ -1,7 +1,7 @@
 # Terms of Use
 
 By using iCodeX you agree to these terms.
-Copyright (c) 2026 NGI Studio (NRG). All rights reserved.
+Copyright (c) 2026–2027 NGI Studio (NRG). All rights reserved.
 See also [LICENSE](LICENSE) and [PRIVACY.md](PRIVACY.md).
 
 ## License key

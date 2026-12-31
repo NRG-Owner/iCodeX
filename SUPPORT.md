@@ -20,5 +20,5 @@ When asking for help, please include:
 For security issues, see [SECURITY.md](SECURITY.md) — please report
 them privately, not in public.
 
-Copyright (c) 2026 NGI Studio (NRG). All rights reserved.
+Copyright (c) 2026–2027 NGI Studio (NRG). All rights reserved.
 Developer by NGI Studio · Developers By NrgOwner

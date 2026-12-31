@@ -34,7 +34,7 @@ Please update to the latest version before reporting an issue.
 
 ## Copyright & License
 
-iCodeX is proprietary software. Copyright (c) 2026 NGI Studio (NRG).
+iCodeX is proprietary software. Copyright (c) 2026–2027 NGI Studio (NRG).
 All rights reserved. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
 Reverse engineering, bypassing license-key/login/update/integrity
 checks, or redistributing builds is not permitted.

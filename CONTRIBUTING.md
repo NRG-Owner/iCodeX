@@ -1,7 +1,7 @@
 # Contributing
 
 iCodeX is **proprietary software** by NGI Studio (NRG).
-Copyright (c) 2026 NGI Studio (NRG). All rights reserved.
+Copyright (c) 2026–2027 NGI Studio (NRG). All rights reserved.
 See [LICENSE](LICENSE) and [NOTICE](NOTICE).
 
 ## Code contributions

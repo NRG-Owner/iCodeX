@@ -20,5 +20,5 @@ All notable changes to iCodeX are listed here.
 - 11 languages, themes and Settings toggles.
 - iOS 17+, iPhone and iPad.
 
-Copyright (c) 2026 NGI Studio (NRG). All rights reserved.
+Copyright (c) 2026–2027 NGI Studio (NRG). All rights reserved.
 Developer by NGI Studio · Developers By NrgOwner

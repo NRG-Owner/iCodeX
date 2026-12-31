@@ -58,6 +58,16 @@
 - A new version planned to build iOS DyLib / IPA from Android.
 - **aCodeX** for Android, planned with new features.
 
+## Docs
+
+- [Support](SUPPORT.md) — get help through the official channels
+- [Privacy Policy](PRIVACY.md)
+- [Terms of Use](TERMS.md)
+- [Changelog](CHANGELOG.md)
+- [Security Policy](SECURITY.md) — report security issues privately
+- [Contributing](CONTRIBUTING.md) — proprietary software; bug reports welcome
+- [License](LICENSE) · [Notice](NOTICE)
+
 ## License
 
 iCodeX is proprietary software. See [LICENSE](LICENSE) — all rights reserved by NGI Studio (NRG). Copying, modifying, redistributing, reverse engineering, or rebranding is not permitted without prior written permission.
@@ -75,7 +85,7 @@ Developers By **NrgOwner**
 
 ## Copyright & Trademarks
 
-Copyright (c) 2026 NGI Studio (NRG). All rights reserved.
+Copyright (c) 2026–2027 NGI Studio (NRG). All rights reserved.
 
 iCodeX and NGI Studio names and logos are the property of NGI Studio (NRG).
 

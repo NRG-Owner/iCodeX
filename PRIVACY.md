@@ -1,7 +1,7 @@
 # Privacy Policy
 
 iCodeX is developed by NGI Studio (NRG).
-Copyright (c) 2026 NGI Studio (NRG). All rights reserved.
+Copyright (c) 2026–2027 NGI Studio (NRG). All rights reserved.
 
 ## What iCodeX uses
 
